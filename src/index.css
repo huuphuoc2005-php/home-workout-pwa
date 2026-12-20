@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Chấm nền tinh tế theo bảng màu chủ đạo */
+.bg-editorial-dots {
+  background-image: radial-gradient(rgba(61, 50, 47, 0.12) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Ẩn thanh cuộn phụ nhưng vẫn cho phép cuộn mượt */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Thanh cuộn tinh gọn theo bảng màu Plum / Slatemist / Violet */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #A2A3AF;
+}
+::-webkit-scrollbar-thumb {
+  background: #3F284A;
+  border-radius: 9999px;
+  border: 2px solid #A2A3AF;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7F50DE;
+}
+
+/* Vùng bấm chuẩn */
+.touch-target {
+  min-height: 44px;
+  min-width: 44px;
+}
